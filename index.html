@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e9">
+  <meta name="description" content="一间离线互动可视化工作室：分步探索算法、网络与机械系统。">
+  <title>可视化工坊 · 看懂系统如何运作</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="可视化工坊首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>FIELDNOTES <small>可视化工坊</small></span>
+      </a>
+      <nav class="top-nav" aria-label="主导航">
+        <a class="nav-link active" href="#home" data-nav="home">探索</a>
+        <a class="nav-link" href="#studio" data-nav="studio">工作台</a>
+      </nav>
+      <div class="top-actions">
+        <span class="offline-badge"><span></span> 本地运行</span>
+        <button id="theme-toggle" class="icon-button" type="button" aria-label="切换深色模式" title="切换主题">◐</button>
+      </div>
+    </header>
+
+    <main id="home-view">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> 一起拆解复杂事物</p>
+          <h1>把「怎么运作」<br><em>看得见。</em></h1>
+          <p class="hero-intro">从一个具体问题出发，沿着过程一步一步看。调节参数、预测下一步，再用自己的判断验证理解。</p>
+          <a href="#library" class="primary-link">打开一节互动课 <span>↘</span></a>
+          <div class="hero-foot"><span>01 — 03</span><span class="hero-rule"></span><span>全部内容在本机运行</span></div>
+        </div>
+        <div class="hero-art" aria-label="原创的抽象系统线路图插画">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <img src="assets/cover-orbit.svg" alt="由节点与轨道组成的原创系统示意图">
+          <span class="art-label label-top">SYSTEM / 01</span><span class="art-label label-bottom">观察 · 推演 · 理解</span>
+          <span class="art-dot"></span>
+        </div>
+      </section>
+
+      <section id="library" class="library-section">
+        <div class="section-heading">
+          <div><p class="eyebrow">课程目录 / 互动实验</p><h2>挑一个系统，<em>动手看看。</em></h2></div>
+          <span class="section-count">3 个本地演示 <b>↗</b></span>
+        </div>
+        <div id="lesson-grid" class="lesson-grid"></div>
+      </section>
+      <footer class="page-footer"><span>FIELDNOTES / 2026</span><span>离线优先 · 自绘插画 · 无外部依赖</span></footer>
+    </main>
+
+    <main id="studio-view" hidden>
+      <section class="studio-header">
+        <a class="back-link" href="#home">← 返回课程目录</a>
+        <div class="studio-title-row"><div><p class="eyebrow" id="studio-category"></p><h1 id="studio-title"></h1></div><button id="voice-toggle" class="secondary-button" type="button" title="使用设备本地语音">▷ <span>朗读本步</span></button></div>
+        <p id="studio-summary" class="studio-summary"></p>
+      </section>
+      <section class="studio-layout">
+        <div class="stage-column">
+          <div class="stage-meta"><span><b class="live-dot"></b> 实时模型</span><span id="step-counter">步骤 01 / 05</span></div>
+          <div class="visual-card">
+            <div class="visual-toolbar"><span id="stage-label">系统示意</span><span>交互视图 <b>·</b> 可调节</span></div>
+            <div id="visual-stage" class="visual-stage"></div>
+            <div id="telemetry" class="telemetry"></div>
+          </div>
+          <div class="controls-row"><button id="prev-step" class="round-control" type="button" aria-label="上一步">←</button><button id="play-toggle" class="play-button" type="button"><span>▶</span> <span id="play-label">播放过程</span></button><button id="next-step" class="round-control" type="button" aria-label="下一步">→</button></div>
+          <div id="step-dots" class="step-dots" aria-label="过程步骤"></div>
+        </div>
+        <aside class="lesson-column">
+          <div class="lesson-progress"><span>学习路径</span><span id="progress-label">1 / 5</span></div>
+          <div class="progress-track"><i id="progress-fill"></i></div>
+          <article class="explanation-card">
+            <p class="step-kicker" id="step-kicker"></p><h2 id="step-title"></h2><p id="step-body" class="step-body"></p>
+            <div id="tune-box" class="tune-box" hidden></div>
+            <div id="variant-box" class="variant-box" hidden></div>
+          </article>
+          <section id="challenge-card" class="challenge-card" hidden>
+            <p class="eyebrow">轮到你来推演</p><h3 id="challenge-question"></h3><div id="challenge-options" class="challenge-options"></div><p id="challenge-feedback" class="challenge-feedback" aria-live="polite"></p>
+          </section>
+          <button id="reset-button" class="reset-button" type="button">↺ <span>重置本节</span></button>
+        </aside>
+      </section>
+      <footer class="page-footer studio-footer"><span>模型演示旨在帮助理解概念</span><span>FIELDNOTES / 本地工作台</span></footer>
+    </main>
+  </div>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
