@@ -8,7 +8,7 @@ function renderCards(){
   $('lesson-grid').innerHTML=lessons.map((lesson,index)=>`<article class="lesson-card" role="link" tabindex="0" data-lesson="${lesson.id}" aria-label="打开课程：${lesson.title}"><div class="card-art"><img src="${lesson.image}" alt="${lesson.imageAlt}" loading="lazy"><span class="card-index">0${index+1} / 03</span></div><div class="card-copy"><p class="card-category">${lesson.category}</p><h3>${lesson.title}</h3><p>${lesson.short}</p><div class="card-foot"><span>${lesson.duration} · 互动演示</span><b>↗</b></div></div></article>`).join('');
   document.querySelectorAll('[data-lesson]').forEach(card=>{
     const open=()=>location.hash=`studio/${card.dataset.lesson}`;
-    card.addEventListener('click',open);card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+    card.addEventListener('click',open);card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();location.hash=`studio/${card.dataset.lesson}`;}});
   });
 }
 function route(){

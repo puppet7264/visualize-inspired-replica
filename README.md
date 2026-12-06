@@ -1,6 +1,6 @@
 # 可视化工坊（Fieldnotes）
 
-一个受 [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) 的互动解释器理念启发而独立编写的中文小型演示项目。**这不是上游项目的代码移植，也不是完整功能等价实现。**课程代码、文案、界面和 `assets/*.svg` 插画均为本项目单独创作；未复制上游图像、视频、代码或品牌图形。在线体验：[打开 GitHub Pages](https://puppet7264.github.io/visualize-inspired-replica/)（如页面尚未启用，请先在仓库 Settings → Pages 选择从 `main` 分支根目录部署）。
+一个受 [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) 的互动解释器理念启发而独立编写的中文小型演示项目。**这不是上游项目的代码移植，也不是完整功能等价实现。**课程代码、文案、界面和 `assets/*.svg` 插画均为本项目单独创作；未复制上游图像、视频、代码或品牌图形。
 
 ## 原项目观察
 
